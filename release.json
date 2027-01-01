@@ -1,0 +1,11 @@
+{
+  "gseek": "v0.2.5",
+  "selo": "v0.12.0",
+  "architectures": [
+    "x86_64",
+    "aarch64"
+  ],
+  "files": 378,
+  "bytes": 10812687,
+  "largest_asset_bytes": 3270535
+}
